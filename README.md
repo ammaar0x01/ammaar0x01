@@ -7,7 +7,7 @@ Welcome to my GitHub profile! I'm a passionate software developer with a focus o
 - 📫 How to reach me: Github and LinkedIn
 
 Visit my website to learn more about me at
-<a href="https://ammaar0x01.netlify.app" target="_blank">https://ammaar0x01.netlify.app</a>
+<a href="https://ammaar0x01.netlify.app" target="_blank">https://ammaar0x01.vercel.app</a>
 
 ---
 
@@ -36,6 +36,5 @@ Visit my website to learn more about me at
 ---
 
 ### Contact me
-- Email: rfxammaar@gmail.com
-- LinkedIn: https://za.linkedin.com/in/ammaar-495a71271
+- LinkedIn: https://za.linkedin.com/in/ammaar0x01
 ---
